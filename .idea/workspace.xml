@@ -1,7 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="ChangeListManager">
-    <list default="true" id="e3daea28-0551-4b13-ab45-39306edd8b83" name="Changes" comment="" />
+    <list default="true" id="e3daea28-0551-4b13-ab45-39306edd8b83" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/src/cerca/Cerca2.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/ordena/OrdenacioArrays.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/tad2/ArbreBST.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/tad2/Cua.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/tad2/CuaNodeBST.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/tad2/LlistaNodes.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/tad2/MainArbreBST.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/tad2/MainCua.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/tad2/MainLlistaNodes.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/tad2/MainPila.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/tad2/Node.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/tad2/NodeBST.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/tad2/Pila.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -42,7 +57,7 @@
     &quot;project.structure.last.edited&quot;: &quot;Libraries&quot;,
     &quot;project.structure.proportion&quot;: &quot;0.15&quot;,
     &quot;project.structure.side.proportion&quot;: &quot;0.2&quot;,
-    &quot;settings.editor.selected.configurable&quot;: &quot;reference.settings.ide.settings.uml&quot;
+    &quot;settings.editor.selected.configurable&quot;: &quot;org.jetbrains.plugins.github.ui.GithubSettingsConfigurable&quot;
   }
 }</component>
   <component name="RecentsManager">
@@ -57,20 +72,20 @@
       <recent name="C:\Users\tonim\IdeaProjects\JavaExamples\data\planetes" />
     </key>
     <key name="CopyClassDialog.RECENTS_KEY">
+      <recent name="tad2" />
       <recent name="funcions" />
       <recent name="vocabulari" />
       <recent name="generica" />
       <recent name="motion" />
-      <recent name="processing" />
     </key>
   </component>
-  <component name="RunManager" selected="Application.MainSchedulerRR">
-    <configuration name="Main" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="swappin123.Main" />
+  <component name="RunManager" selected="Application.OrdenacioArrays">
+    <configuration name="Cerca2" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="cerca.Cerca2" />
       <module name="JavaExamples" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="swappin123.*" />
+          <option name="PATTERN" value="cerca.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -78,12 +93,12 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="MainSchedulerFIFO" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="scheduler1.MainSchedulerFIFO" />
+    <configuration name="MainArbreBST" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="tad2.MainArbreBST" />
       <module name="JavaExamples" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="scheduler1.*" />
+          <option name="PATTERN" value="tad2.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -91,12 +106,12 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="MainSchedulerRR" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="scheduler1.MainSchedulerRR" />
+    <configuration name="MainCua" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="tad2.MainCua" />
       <module name="JavaExamples" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="scheduler1.*" />
+          <option name="PATTERN" value="tad2.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -104,12 +119,12 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="MainSchedulerSJF" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="scheduler1.MainSchedulerSJF" />
+    <configuration name="MainLlistaNodes" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="tad2.MainLlistaNodes" />
       <module name="JavaExamples" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="scheduler1.*" />
+          <option name="PATTERN" value="tad2.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -117,12 +132,12 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="MainSchedulerSRJF" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="scheduler1.MainSchedulerSRJF" />
+    <configuration name="OrdenacioArrays" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="ordena.OrdenacioArrays" />
       <module name="JavaExamples" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="scheduler1.*" />
+          <option name="PATTERN" value="ordena.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -132,11 +147,11 @@
     </configuration>
     <recent_temporary>
       <list>
-        <item itemvalue="Application.MainSchedulerRR" />
-        <item itemvalue="Application.MainSchedulerSRJF" />
-        <item itemvalue="Application.MainSchedulerSJF" />
-        <item itemvalue="Application.MainSchedulerFIFO" />
-        <item itemvalue="Application.Main" />
+        <item itemvalue="Application.OrdenacioArrays" />
+        <item itemvalue="Application.Cerca2" />
+        <item itemvalue="Application.MainArbreBST" />
+        <item itemvalue="Application.MainLlistaNodes" />
+        <item itemvalue="Application.MainCua" />
       </list>
     </recent_temporary>
   </component>
@@ -610,14 +625,17 @@
       <workItem from="1791454441602" duration="2668000" />
       <workItem from="1791483249631" duration="717000" />
       <workItem from="1791540718100" duration="599000" />
-      <workItem from="1792950464539" duration="335000" />
-    </task>
-    <task id="LOCAL-00287" summary="Exemples">
-      <created>1763112513088</created>
-      <option name="number" value="00287" />
-      <option name="presentableId" value="LOCAL-00287" />
-      <option name="project" value="LOCAL" />
-      <updated>1763112513089</updated>
+      <workItem from="1792950464539" duration="418000" />
+      <workItem from="1792950911564" duration="889000" />
+      <workItem from="1792997713885" duration="74000" />
+      <workItem from="1794553303148" duration="6310000" />
+      <workItem from="1795087062429" duration="3822000" />
+      <workItem from="1795167570044" duration="225000" />
+      <workItem from="1795691532432" duration="5315000" />
+      <workItem from="1795705228216" duration="261000" />
+      <workItem from="1795762792752" duration="3467000" />
+      <workItem from="1795783362747" duration="7000" />
+      <workItem from="1796296473603" duration="4007000" />
     </task>
     <task id="LOCAL-00288" summary="Exemples">
       <created>1763977460403</created>
@@ -955,7 +973,14 @@
       <option name="project" value="LOCAL" />
       <updated>1792950543413</updated>
     </task>
-    <option name="localTasksCounter" value="336" />
+    <task id="LOCAL-00336" summary="Exemples">
+      <created>1792950808385</created>
+      <option name="number" value="00336" />
+      <option name="presentableId" value="LOCAL-00336" />
+      <option name="project" value="LOCAL" />
+      <updated>1792950808385</updated>
+    </task>
+    <option name="localTasksCounter" value="337" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
