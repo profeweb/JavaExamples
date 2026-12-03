@@ -7,12 +7,14 @@ public class OrdenacioArrays {
         int[] nums = { 3, 7, 2, 5, 1, 8, 6};
 
         // Posició del valor mínim dins l'array
-        System.out.println("Pos Mínim: " + posMinim(nums, 0, nums.length-1));
+        //System.out.println("Pos Mínim: " + posMinim(nums, 0, nums.length-1));
 
         // Abans d'ordenar
         printArray(nums);
 
-        insertion(nums);
+        //insertion(nums);
+        //selection(nums);
+        bubble(nums);
 
         // Després d'ordenar
         printArray(nums);
@@ -51,5 +53,27 @@ public class OrdenacioArrays {
             }
         }
         return pos;
+    }
+
+    public static void selection(int[] a){
+
+        for(int i=0; i<a.length-1; i++){
+            int pos = posMinim(a, i, a.length-1);
+            int temp = a[i];
+            a[i] = a[pos];
+            a[pos] = temp;
+        }
+    }
+
+    public static void bubble(int[] a){
+        for(int i=0; i<a.length-1; i++){
+            for(int j=i+1; j<a.length; j++){
+                if(a[i]>a[j]){
+                    int temp = a[i];
+                    a[i] = a[j];
+                    a[j] = temp;
+                }
+            }
+        }
     }
 }
