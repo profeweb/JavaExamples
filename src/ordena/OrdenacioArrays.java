@@ -14,7 +14,9 @@ public class OrdenacioArrays {
 
         //insertion(nums);
         //selection(nums);
-        bubble(nums);
+        //bubble(nums);
+        //bubbleRec(nums,nums.length-1);
+        mergeSort(nums, 0, nums.length-1);
 
         // Després d'ordenar
         printArray(nums);
@@ -76,4 +78,74 @@ public class OrdenacioArrays {
             }
         }
     }
+
+    public static void swap(int[] a, int i, int j){
+        int temp = a[i];
+        a[i] = a[j];
+        a[j] = temp;
+    }
+
+    public static void bubbleRec(int[] a, int f){
+        if(f>0){
+            for(int i=0; i<f; i++){
+                if(a[i] > a[i+1]){
+                    swap(a, i, i+1);
+                }
+            }
+            bubbleRec(a, f-1);
+        }
+    }
+
+    public static void mergeSort(int[] a, int b, int t){
+        if(b<t){
+            int mid = (b + t) / 2;
+            mergeSort(a, b, mid);
+            mergeSort(a, mid+1, t);
+            merge(a, b, mid, t);
+        }
+    }
+
+    public static void merge(int[] A, int b, int m, int e){
+        int i = b;
+        int j = m + 1;
+        int index = b;
+        int k;
+
+        int[] temp = new int[A.length];
+
+        while(i<=m && j<=e){
+            if(A[i]<A[j]){
+                temp[index] = A[i];
+                i = i+1;
+            }
+            else {
+                temp[index] = A[j];
+                j = j+1;
+            }
+            index++;
+        }
+
+        if(i>m){
+            while(j<=e){
+                temp[index] = A[j];
+                index++;
+                j++;
+            }
+        }
+        else   {
+            while(i<=m){
+                temp[index] = A[i];
+                index++;
+                i++;
+            }
+        }
+        k = b;
+        while(k<index)  {
+            A[k]=temp[k];
+            k++;
+        }
+    }
 }
+
+
+

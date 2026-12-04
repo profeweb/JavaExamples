@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="ChangeListManager">
-    <list default="true" id="e3daea28-0551-4b13-ab45-39306edd8b83" name="Changes" comment="Exemples">
+    <list default="true" id="e3daea28-0551-4b13-ab45-39306edd8b83" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/ordena/OrdenacioArrays.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/ordena/OrdenacioArrays.java" afterDir="false" />
     </list>
@@ -623,14 +623,9 @@
       <workItem from="1795705228216" duration="261000" />
       <workItem from="1795762792752" duration="3467000" />
       <workItem from="1795783362747" duration="7000" />
-      <workItem from="1796296473603" duration="5653000" />
-    </task>
-    <task id="LOCAL-00289" summary="Exemples">
-      <created>1764527047281</created>
-      <option name="number" value="00289" />
-      <option name="presentableId" value="LOCAL-00289" />
-      <option name="project" value="LOCAL" />
-      <updated>1764527047281</updated>
+      <workItem from="1796296473603" duration="5913000" />
+      <workItem from="1796336735072" duration="686000" />
+      <workItem from="1796367220832" duration="2288000" />
     </task>
     <task id="LOCAL-00290" summary="Exemples">
       <created>1764587151412</created>
@@ -968,7 +963,14 @@
       <option name="project" value="LOCAL" />
       <updated>1796301077533</updated>
     </task>
-    <option name="localTasksCounter" value="338" />
+    <task id="LOCAL-00338" summary="Exemples">
+      <created>1796302934670</created>
+      <option name="number" value="00338" />
+      <option name="presentableId" value="LOCAL-00338" />
+      <option name="project" value="LOCAL" />
+      <updated>1796302934670</updated>
+    </task>
+    <option name="localTasksCounter" value="339" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
